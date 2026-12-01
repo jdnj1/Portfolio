@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# base de datos local (guestbook en desarrollo)
+local.db
+local.db-journal
+local.db-*
+
+# notas de trabajo locales (no forman parte de la documentación pública)
+MEMORY.md
