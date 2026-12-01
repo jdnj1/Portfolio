@@ -1,8 +1,6 @@
 /**
  * Configuración central del sitio.
  *
- * Edita este archivo para personalizar tu nombre, redes y datos
- * de contacto — todo el sitio se alimenta de aquí.
  */
 export const siteConfig = {
   /** Tu nombre (se muestra en el hero, navbar y footer) */
@@ -17,7 +15,7 @@ export const siteConfig = {
   /** Disponibilidad mostrada en el hero y en contacto */
   availability: "Full-stack · Remoto o híbrido",
   /** URL final del sitio (para metadata/SEO) */
-  url: "https://example.com",
+  url: "https://portfolio-neme.vercel.app/",
   /** Descripción corta para SEO */
   description:
     "Portfolio de Neme, desarrollador full-stack. Construyo productos web de principio a fin: interfaces, APIs y bases de datos.",
