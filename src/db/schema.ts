@@ -3,9 +3,9 @@ import { integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
 /**
  * Tabla del guestbook.
  *
- * En desarrollo usa SQLite local (`local.db`). Para producción
- * mira el README: migrar a Turso, Neon u otra base de datos
- * real es un cambio de driver y credenciales.
+ * En desarrollo usa SQLite local (`local.db`); en producción, Turso.
+ * La conexión se configura con DATABASE_URL y DATABASE_AUTH_TOKEN
+ * (ver README).
  */
 export const guestbook = sqliteTable("guestbook", {
   id: integer("id").primaryKey({ autoIncrement: true }),

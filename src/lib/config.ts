@@ -2,15 +2,20 @@
  * Configuración central del sitio.
  *
  */
+/**
+ * Configuración central del sitio.
+ *
+ * Contiene nombre, redes y datos de contacto que se muestran en la web.
+ */
 export const siteConfig = {
-  /** Tu nombre (se muestra en el hero, navbar y footer) */
+  /** Nombre corto (se muestra en el hero, navbar y footer) */
   name: "Neme",
   fullName: "Jose Daniel Neme Jerez",
-  /** Tu rol profesional */
+  /** Rol profesional */
   role: "Desarrollador Full-Stack",
-  /** Email de contacto (usa el que quieras mostrar) */
+  /** Email de contacto visible en la web */
   email: "josedanielnemejerez@gmail.com",
-  /** Ubicación que quieres mostrar */
+  /** Ubicación que se muestra en la web */
   location: "Alicante",
   /** Disponibilidad mostrada en el hero y en contacto */
   availability: "Full-stack · Remoto o híbrido",
