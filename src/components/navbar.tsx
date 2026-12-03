@@ -48,8 +48,8 @@ export function Navbar() {
           onClick={() => setOpen(false)}
         >
           <span className="text-emerald-400">~/</span>
-          {siteConfig.name}
-          <span className="text-emerald-400">.dev</span>
+          Portfolio
+          <span className="text-emerald-400">.{siteConfig.name}</span>
         </Link>
 
         {/* Navegación escritorio */}

@@ -20,8 +20,8 @@ export async function Footer() {
           © {year}{" "}
           <span className="font-mono">
             <span className="text-emerald-400">~/</span>
-            {siteConfig.name}
-            <span className="text-emerald-400">.dev</span>
+            Portfolio
+            <span className="text-emerald-400">.{siteConfig.name}</span>
           </span>
         </p>
         <p className="font-mono text-xs">
